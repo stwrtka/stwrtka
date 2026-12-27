@@ -1,6 +1,5 @@
 ## Hi, I’m Khadija‎
 
-🔗 CS + CTS & Math student at UofG </br>
 𐔌՞. .՞𐦯 I like apples
 
 
